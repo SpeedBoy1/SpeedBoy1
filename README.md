@@ -23,8 +23,8 @@
 
 | Projet | Description |
 |--------|-------------|
-| 🦅 **[EagleCheck](https://eaglecheck.saeicubetech.com)** | SIRH intelligent pour l'Afrique francophone : présence temps réel, paie automatisée, IA prédictive et rapports auto. |
-| 💳 **[FinAccess](https://solicompta.com/)** | Plateforme de gestion financière et comptable pour démocratiser les outils professionnels auprès des PME africaines. |
+|**[Ool](https://ool.saeicubetech.com/)** | SIRH intelligent pour l'Afrique francophone : présence temps réel, paie automatisée, IA prédictive et rapports auto. |
+|**[FinAccess](https://solicompta.com/)** | Plateforme de gestion financière et comptable pour démocratiser les outils professionnels auprès des PME africaines. |
 
 ### 🛠️ Stack technique
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
